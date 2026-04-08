@@ -1,0 +1,22 @@
+# ─── Core ML / Deep Learning ──────────────────────────────────────────────────
+tensorflow>=2.10.0          # ResNet50, GlobalMaxPooling2D, Keras preprocessing
+
+# ─── Numerical Computing ──────────────────────────────────────────────────────
+numpy>=1.23.0               # Array ops, norm calculations
+
+# ─── Machine Learning ─────────────────────────────────────────────────────────
+scikit-learn>=1.1.0         # NearestNeighbors (KNN for recommendations)
+
+# ─── Image Processing ─────────────────────────────────────────────────────────
+Pillow>=9.0.0               # Image.open() used in main.py (Streamlit display)
+opencv-python>=4.6.0        # cv2.imread / cv2.imshow used in test.py
+
+# ─── Progress Bar ─────────────────────────────────────────────────────────────
+tqdm>=4.64.0                # Progress bar during feature extraction (app.py)
+
+# ─── Web App ──────────────────────────────────────────────────────────────────
+streamlit>=1.20.0           # UI framework for main.py
+
+# ─── Standard Library (no install needed) ────────────────────────────────────
+# pickle  → built-in
+# os      → built-in
